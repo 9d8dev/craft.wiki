@@ -1,0 +1,6 @@
+- [Home](home)
+- [Components](components)
+  - [Typography](components#typography)
+  - [Layout](components#layout-components)
+  - [Nav](components#nav-component)
+  - [Footer](components#footer-component)
